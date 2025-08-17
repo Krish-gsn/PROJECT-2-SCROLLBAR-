@@ -1,0 +1,205 @@
+@font-face {
+    font-family:'inter' ;
+    src: url(./fonts/Gilroy-Light.woff2);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'inter';
+}
+html,body{
+    width: 100%;
+    height: 100%;
+}
+#main{
+    width: 100%;
+    height: 100%;
+    /* background-color: rebeccapurple; */
+}
+#nav{
+    width: 100%;
+    height: 7%;
+    /* background-color: red; */
+    display: flex;
+    justify-content: space-between;
+    /* align-items: center; */
+    padding: 0 2.5vw;
+}
+#box1{
+    display: flex;
+    align-items: center;
+}
+.gola{
+    width: 1.7vw;
+    height: 1.7vw;
+    background-color: black;
+    border-radius: 50%;
+}
+#box2{
+    display: flex;
+    align-items: center;
+    gap: 2.5vw;
+    text-transform: capitalize;
+}
+#box2 h3{
+    font-size: 1.4vw;
+    font-weight: 500;
+}
+#nav2{
+    width: 100%;
+    height: 8%;
+    /* background-color: blue; */
+    padding: 0 2.5vw;
+    display: flex;
+    align-items: center;
+    gap: 3.5vw;
+    text-transform: uppercase;
+}
+#nav2 h3{
+    font-size: 1.5vw;
+}
+#content{
+    width: 100%;
+    height: 37%;
+    /* background-color: gold; */
+    display: flex;
+    /* flex-wrap: nowrap; */
+    overflow-x: auto;
+}
+.elem{
+    width: 70%;
+    height: 100%;
+    /* background-color: brown; */
+    /* border: 1vw black solid; */
+    flex-shrink: 0;
+    font-size: 6.9vw;
+    font-weight: 500;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#content::-webkit-scrollbar{
+    background-color: transparent;
+    height: 0.4vw;
+}
+#content::-webkit-scrollbar-thumb{
+    background-color: orangered;
+}
+#image{
+    width: 100%;
+    height: calc(100% - (37% + 15%));
+    /* background-color: aqua; */
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+}
+#image img{
+    flex-shrink: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+#image img:nth-child(2){
+    object-position: 50% 30%;
+}
+#image img:nth-child(3){
+    object-position: 50% 30%;
+}
+#image::-webkit-scrollbar{
+    display: none;
+}
+@media (max-width:600px) {
+     #main{
+    width: 100%;
+    height: 100%;
+    /* background-color: rebeccapurple; */
+ }
+ #nav{
+    width: 100%;
+    height: 6.8%;
+    /* background-color: red; */
+    display: flex;
+    justify-content: space-between;
+    /* align-items: center; */
+    padding: 0 2.8vw;
+}
+#box1{
+    display: flex;
+    align-items: center;
+}
+.gola{
+    width: 4.5vw;
+    height: 4.5vw;
+    background-color: black;
+    border-radius: 50%;
+}
+#box2{
+    display: flex;
+    align-items: center;
+    gap: 2.9vw;
+    text-transform: capitalize;
+}
+#box2 h3{
+    font-size: 2.8vw;
+    font-weight: 500;
+}
+
+#nav2{
+    width: 100%;
+    height: 7%;
+    /* background-color: blue; */
+    padding: 0 2.5vw;
+    display: flex;
+    align-items: center;
+    gap: 3.8vw;
+    text-transform: uppercase;
+}
+#nav2 h3{
+    font-size: 2.7vw;
+}
+#content{
+    width: 100%;
+    height: 35%;
+    /* background-color: gold; */
+    display: flex;
+    /* flex-wrap: nowrap; */
+    overflow-x: auto;
+}
+.elem{
+    width: 80%;
+    height: 100%;
+    /* background-color: brown; */
+    /* border: 1vw black solid; */
+    flex-shrink: 0;
+    font-size: 7.9vw;
+    font-weight: 500;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#content::-webkit-scrollbar{
+    background-color: transparent;
+    height: 0.7vw;
+}
+#content::-webkit-scrollbar-thumb{
+    background-color: orangered;
+}
+#image{
+    width: 100%;
+    height: calc(100% - (33.9% + 14.9%));
+    /* background-color: aqua; */
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+}
+#image img{
+    flex-shrink: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+#image::-webkit-scrollbar{
+    display: none;
+}
+}
